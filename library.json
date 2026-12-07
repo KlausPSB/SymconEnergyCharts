@@ -1,0 +1,12 @@
+{
+    "id": "{3F2A6C1E-8B47-4D95-A1C3-5E7D9B0F2A64}",
+    "author": "Klaus Stadler",
+    "name": "SymconEnergyCharts",
+    "url": "https://github.com/KlausPSB/SymconEnergyCharts",
+    "version": "1.0",
+    "build": 1,
+    "date": 1796668800,
+    "compatibility": {
+        "version": "8.1"
+    }
+}

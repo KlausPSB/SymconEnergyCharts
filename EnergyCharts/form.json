@@ -1,0 +1,45 @@
+{
+    "elements": [
+        {
+            "type": "Select", "name": "Country", "caption": "Land (Erzeugung, Austausch, Ampel)",
+            "options": [
+                { "caption": "Deutschland", "value": "de" },
+                { "caption": "Oesterreich", "value": "at" },
+                { "caption": "Schweiz", "value": "ch" },
+                { "caption": "Frankreich", "value": "fr" },
+                { "caption": "Niederlande", "value": "nl" },
+                { "caption": "Belgien", "value": "be" },
+                { "caption": "Polen", "value": "pl" },
+                { "caption": "Tschechien", "value": "cz" },
+                { "caption": "Daenemark", "value": "dk" },
+                { "caption": "Luxemburg", "value": "lu" }
+            ]
+        },
+        {
+            "type": "Select", "name": "BiddingZone", "caption": "Gebotszone (Day-Ahead-Preis)",
+            "options": [
+                { "caption": "DE-LU", "value": "DE-LU" },
+                { "caption": "AT", "value": "AT" },
+                { "caption": "CH", "value": "CH" },
+                { "caption": "FR", "value": "FR" },
+                { "caption": "NL", "value": "NL" },
+                { "caption": "BE", "value": "BE" },
+                { "caption": "PL", "value": "PL" },
+                { "caption": "CZ", "value": "CZ" },
+                { "caption": "DK1", "value": "DK1" },
+                { "caption": "DK2", "value": "DK2" }
+            ]
+        },
+        { "type": "CheckBox", "name": "UseMix", "caption": "Erzeugungsmix abrufen (public_power)" },
+        { "type": "CheckBox", "name": "UseFlows", "caption": "Import/Export abrufen (cbpf)" },
+        { "type": "CheckBox", "name": "UseSignal", "caption": "Stromampel abrufen (signal)" },
+        { "type": "CheckBox", "name": "UsePrice", "caption": "Day-Ahead-Boersenpreise abrufen (price)" },
+        { "type": "NumberSpinner", "name": "SurchargeCt", "caption": "Aufschlag netto (Netzentgelt, Abgaben, Marge)", "suffix": " ct/kWh", "digits": 2 },
+        { "type": "NumberSpinner", "name": "VatPercent", "caption": "Mehrwertsteuer", "suffix": " %", "digits": 1 },
+        { "type": "Label", "caption": "Datenquelle: energy-charts.info (Fraunhofer ISE), Lizenz CC BY 4.0. Namensnennung erforderlich." }
+    ],
+    "actions": [
+        { "type": "Button", "caption": "Jetzt aktualisieren", "onClick": "ECH_Update($id);" }
+    ],
+    "status": []
+}

@@ -1,0 +1,17 @@
+{
+    "id": "{B8D14E27-6A3C-4F59-9E02-7C1A5D3B8F46}",
+    "name": "Energy-Charts",
+    "type": 3,
+    "vendor": "Energy-Charts (Fraunhofer ISE)",
+    "aliases": [],
+    "parentRequirements": [],
+    "childRequirements": [],
+    "implemented": [],
+    "prefix": "ECH",
+    "url": "https://github.com/KlausPSB/SymconEnergyCharts",
+    "status": [
+        { "code": 102, "icon": "active", "caption": "Aktiv" },
+        { "code": 104, "icon": "inactive", "caption": "Keine Funktion aktiviert" },
+        { "code": 202, "icon": "error", "caption": "API-Abruf fehlgeschlagen" }
+    ]
+}
