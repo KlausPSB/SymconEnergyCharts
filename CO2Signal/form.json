@@ -1,0 +1,22 @@
+{
+    "elements": 
+    [
+        { "type": "ValidationTextBox", "name": "Token", "caption": "Token" },
+        { "type": "ValidationTextBox", "name": "Zone", "caption": "Zone" },
+        { "type": "CheckBox", "name": "UsePowerBreakdown", "caption": "Power-Breakdown abrufen (nur mit berechtigtem Key)" }
+    ],
+ 
+    "actions":
+    [
+        { "type": "Button", "label": "Update", "onClick": "CO2_UpdateActive($id);" },
+        { "type": "Label", "caption": "Token bei https://api-portal.electricitymaps.com/ beantragen." }
+
+    ],
+ 
+    "status":
+    [
+        { "code": 102, "icon": "active", "caption": "OK" },
+        { "code": 201, "icon": "error", "caption": "Token fehlt" },
+        { "code": 202, "icon": "error", "caption": "Error 202" }
+    ]
+}

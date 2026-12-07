@@ -1,0 +1,17 @@
+{
+    "id": "{52614650-722D-2C24-F36A-82461CBA1070}",
+    "name": "CO2Signal",
+    "type": 3,
+    "vendor": "Klaus Stadler",
+    "aliases":
+    [
+        "CO2Signal",
+        "Carbon",
+        "CarbonIntensity"
+    ],
+    "url": "",
+    "parentRequirements": [],
+    "childRequirements": [],
+    "implemented": [],
+    "prefix": "CO2"
+}
